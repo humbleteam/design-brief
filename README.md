@@ -267,6 +267,9 @@ A brief can carry up to three of these lines at once, one per optional bullet, i
 **Why did my constraint disappear from the brief?**
 Because someone other than its author could not check it. "Make it modern" has no test behind it, so it gets dropped from Constraints rather than rephrased into something that only sounds checkable. It does not disappear quietly: it ships on its own line under the brief, quoting your words as you wrote them and naming what would turn them into a constraint. That line is standing state, carried through every later edit until you answer it, and answering it is the only way the entry comes back - a checkable restatement ("match the information density of the Stripe dashboard") lands in Constraints and retires the line, while one that is still not checkable replaces the line instead of adding a second underneath it. Dropping is also the commonest reason the bullet ends up short of 2-4, and a bullet marked `(1 of 2-4 - ...)` is the correct outcome there, not a cue to put the wish back to reach the floor.
 
+**What counts as a success metric?**
+One observable, measurable outcome the work is judged on, such as "signup conversion" or "time to first dispatch". The skill sources it straight from your input and will not turn a vague ambition like "make onboarding better" into a number. If none is stated, the brief still ships with the bullet marked `(not stated - need one observable, measurable outcome)`.
+
 **Can Claude write a design brief for me?**
 Yes, from whatever unstructured input you already have - transcripts, docs, chat threads, freetext. It will not invent a problem or audience it cannot source; those two fields trigger a gap report.
 

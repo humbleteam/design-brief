@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.15.0] - 2026-11-23
+
+- README FAQ answers "What counts as a success metric?": one observable, measurable outcome, sourced from the input, never inferred from a vague ambition, and gap-marked when absent. No rule or output changed.
+
 ## [1.14.0] - 2026-11-10
 
 - The README FAQ quoted one of the three ceiling lines verbatim and left the other two in prose. "What if I only have two must-haves?" shows `_Above 3-5 must-haves - 9 stated: ..._` in a block, and then said only that constraints above 4 and a second success metric each get their own form of that line. A reader who went over on one of those two bullets had the fact that a line exists and not the line, so the only place to read its wording was the Step 5 format block in `SKILL.md`.
