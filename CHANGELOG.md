@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.16.0] - 2026-11-28
+
+- SKILL.md edge case for non-English or mixed-language input: brief in the request's language, source quotes kept in the original, no loosened translation of metrics, names or limits.
+
 ## [1.15.0] - 2026-11-23
 
 - README FAQ answers "What counts as a success metric?": one observable, measurable outcome, sourced from the input, never inferred from a vague ambition, and gap-marked when absent. No rule or output changed.

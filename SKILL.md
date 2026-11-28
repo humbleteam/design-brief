@@ -148,6 +148,7 @@ Rebuilding the whole brief from the directive alone is the primary failure mode 
 | Situation | What to do |
 |---|---|
 | Input describes more than one distinct project | Stop before extracting. Ask which project the brief is for. |
+| The input is in a language other than English, or mixes languages (a Russian transcript plus an English spec) | Write the brief in the language the user wrote their request in. Keep quoted source wording in its original language inside the bullet, so the team can find it again, and cite the source as usual. Never translate a metric, a name or a constraint into a looser paraphrase - a translated limit that no longer matches the original is a changed fact. |
 | Two sources disagree on a fact (doc says B2B, transcript says B2C) | Surface the conflict by name, quoting both sources, and ask which is canonical. Never pick silently. |
 | A 50-page document is pasted or attached | Extract normally, but cite the specific section or heading per bullet in the source footer, not just the document name. |
 | Only Problem or only Audience is missing, not both | Gap-report the one missing field (one bullet) and stop - do not build a half brief while waiting on it, and never list a field the input already answered. |
