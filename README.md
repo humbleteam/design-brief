@@ -219,6 +219,37 @@ emptied it, because that is where its state came from. Problem, Audience, Succes
 metric, and Constraints come back byte-for-byte with their own sources untouched,
 and the drop line rides along unanswered, as it did through the first update.
 
+A different project shows the path that returns no brief at all. Input pasted by
+the user, also invented for illustration:
+
+```
+Slack thread, Sept 3:
+- Invoice approval takes about a week - approvals bounce around email and
+  nobody can see where one is stuck.
+- Goal: 90% of invoices approved within 2 days.
+- Must plug into our existing SSO.
+- Web only, and it has to ship before the Q1 close.
+```
+
+Skill output:
+
+```
+Missing to build a brief:
+- Audience: not found in any source - who specifically will use this (role, rough size, key behavior)?
+```
+
+The thread names a process and never the people in it. The person who submits an
+invoice, the approver it waits on, and the finance team chasing both would each
+get a different product, so "approvers" is a guess the input does not support,
+not an inference from it. Audience is one of the two bullets that block a brief,
+so the skill stops here rather than shipping four bullets around a hole.
+
+The report lists one line, not two. Problem is answered in the thread's first
+line, and asking for it again is the mistake Step 2 exists to prevent. Nothing the
+thread did answer is lost either: the reply that names the audience is read
+together with the thread, and the brief that comes back carries the 2-day metric,
+the SSO must-have and both constraints from the original, sourced to it.
+
 ## How it works
 
 - **Read everything before asking anything.** Freetext, docs, transcripts, chat history - all read before a field is marked missing.

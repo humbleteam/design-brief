@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.17.0] - 2026-12-03
+
+- README worked example for the gap report: a Slack thread that states a problem, a metric, a must-have and two constraints but no audience returns one `Missing to build a brief:` line for Audience and no brief, and the reply is read together with the thread so nothing it answered is asked for again. No rule or output changed.
+
 ## [1.16.0] - 2026-11-28
 
 - SKILL.md edge case for non-English or mixed-language input: brief in the request's language, source quotes kept in the original, no loosened translation of metrics, names or limits.
