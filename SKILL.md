@@ -41,6 +41,16 @@ The counts on the three optional bullets - one metric, 3-5 must-haves, 2-4 const
 
 Dropping an unenforceable constraint is the commonest way a bullet lands under its floor - the rule above requires it, and a brief that starts with three constraints and drops two of them ends at one. That is the correct outcome, recorded as a shortfall. Putting "make it modern" back to reach 2 is not.
 
+### A partly stated Audience
+
+Audience has no count range, so the shortfall marker does not reach it, and it has three parts instead: a role, a rough size or segment, and a defining behavior or need. Inputs often give one or two of them - "for clinic receptionists" names a role and nothing else - and until now that left two wrong moves. A gap report asks again for the role the input already gave, which Step 2 forbids. A full bullet means writing a size and a behavior nobody stated, which the never-invent rule forbids.
+
+- **No specific part at all** - "users", "customers", "everyone", or no audience anywhere. The bullet is absent, and Step 4 gap-reports it as before.
+- **At least one specific part, one or two missing.** The bullet ships with what the input gave, and the missing parts are marked inside it, after that text, in one marker: `(no size or segment stated - roughly how many, or which segment?)`, `(no defining behavior stated - what do they do or need that this product serves?)`, or both in one parenthesis when two parts are missing. It does not block the brief.
+- **Never complete the bullet from the product.** "Receptionists" plus a scheduling tool does not make "receptionists who book 30 appointments a day": that number and that behavior came from the brief writer, not the input.
+
+The marker is standing state inside the bullet, the way a shortfall marker is. An edit that supplies the missing part folds it in and the marker goes; an edit that touches another bullet leaves it byte-for-byte.
+
 ### A dropped entry is named, not just gone
 
 Dropping is required. Dropping silently is not, and it is what the skill did. The brief comes back with `(1 of 2-4 - what else is enforceable here?)` on Constraints and no sign anywhere that "make it modern" was read at all, so the only fact the team has is that the bullet is short. The rational answer to a short bullet is to supply what is missing, and the thing they supply is the line they already gave, which gets dropped again. Step 2 exists to stop this skill asking twice for what the input carried; a drop nobody can see does the same damage from the other end.
@@ -102,7 +112,7 @@ _Above one success metric - <n> stated: which single outcome is the work judged 
 
 For a large document, cite the section or heading, not just the filename: `Problem: kickoff-notes.docx, section "Current process"`.
 
-A bullet short of its range carries the shortfall marker from Step 3 inside the bullet, after its entries. The footer is unaffected: a short bullet has a source like any other.
+A bullet short of its range carries the shortfall marker from Step 3 inside the bullet, after its entries. A partly stated Audience carries its missing-part marker the same way. The footer is unaffected: a short bullet has a source like any other.
 
 An empty bullet has two markers and they are not interchangeable. `(not stated - ...)` means no source ever answered this bullet, and the text after the dash says what would. `(none - removed on this edit)` means a source did answer it and this edit's directive took the last entry out (Step 6.7), so there is nothing to ask for - asking would be asking for the thing the user just removed. The marker on the line is the only thing that tells the next reader which of the two happened, and an emptied bullet written `(not stated - ...)` reads as a bullet nobody has answered yet. Their footers differ for the same reason: a bullet that was never answered is sourced `not found`, and an emptied one keeps the source it had plus the directive that emptied it, because that is where its state came from.
 
@@ -151,6 +161,7 @@ Rebuilding the whole brief from the directive alone is the primary failure mode 
 | The input is in a language other than English, or mixes languages (a Russian transcript plus an English spec) | Write the brief in the language the user wrote their request in. Keep quoted source wording in its original language inside the bullet, so the team can find it again, and cite the source as usual. Never translate a metric, a name or a constraint into a looser paraphrase - a translated limit that no longer matches the original is a changed fact. |
 | Two sources disagree on a fact (doc says B2B, transcript says B2C) | Surface the conflict by name, quoting both sources, and ask which is canonical. Never pick silently. |
 | A 50-page document is pasted or attached | Extract normally, but cite the specific section or heading per bullet in the source footer, not just the document name. |
+| The input names the audience only partly ("for clinic receptionists": a role, no size, no behavior) | Not a gap report - the input answered Audience in part. Ship the bullet with what was given and mark the missing parts inside it: `(no size or segment stated - ...; no defining behavior stated - ...)`. Never fill them from what the product seems to imply. A bare "users" or "customers" is still no audience and still gap-reports. |
 | Only Problem or only Audience is missing, not both | Gap-report the one missing field (one bullet) and stop - do not build a half brief while waiting on it, and never list a field the input already answered. |
 | Success metric, Must-haves, or Constraints is missing but Problem and Audience are present | Build the brief. Mark the missing bullet `(not stated - ...)`. Do not gap-report for these three. |
 | A directive arrives but no brief exists yet in the conversation | Treat it as a fresh brief with very thin input - most fields will gap-report. Do not fabricate a brief around a bare directive. |
@@ -180,7 +191,7 @@ Rebuilding the whole brief from the directive alone is the primary failure mode 
 
 - Never invent a value. If it is not in the input, it is either a gap-report line (Problem/Audience) or a `(not stated - ...)` marker (the other three).
 - The counts are a target shape, not a gate. A bullet ships with what the input supports, plus a shortfall marker when that is under its range. Padding a bullet to reach 3 must-haves or 2 constraints is inventing a value, and trimming one to fit a ceiling is dropping a fact the team gave you. Over the range every entry stays and the line under the brief carries that bullet's own question. All three optional bullets have a ceiling, not only Must-haves.
-- Audience needs a role, a rough size or segment, and a defining behavior - never just "users" or "customers."
+- Audience needs a role, a rough size or segment, and a defining behavior - never just "users" or "customers." A bullet with at least one specific part ships with the missing parts marked inside it; a bullet with none is a gap report.
 - Constraints must be checkable by someone other than the author. Drop a vague constraint rather than dressing it up as an enforceable one, and name the drop under the brief. A drop the output never mentions reads as a line nobody read, and it comes back next round.
 - A drop line is standing state. It rides every later edit until the user answers it; a checkable restatement retires the line and lands in the bullet, and one that is still unenforceable replaces the line rather than adding a second.
 - A ceiling line is standing state that is recounted rather than merely carried. Its `<n>` is read off the bullet as each edit re-emits it, it retires when the bullet comes back inside its range, and it is the one line of the two that can be rebuilt from the brief alone.

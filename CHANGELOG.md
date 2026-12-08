@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.18.0] - 2026-12-08
+
+- New Step 3 rule for a partly stated Audience. Audience has three parts - role, rough size or segment, defining behavior - and no count range, so the shortfall marker never reached it. An input like "for clinic receptionists" gives a role and nothing else, which left a gap report (asking again for a role the input gave, against Step 2) or a full bullet (inventing a size and a behavior). It now ships with what the input gave and one marker inside the bullet naming the missing parts, `(no size or segment stated - roughly how many, or which segment?)` and its behavior twin. A bare "users" or "customers" is still no audience and still gap-reports. Matching lines in Step 5, the edge-case table, the rules list and the README How it works bullet.
+
 ## [1.17.0] - 2026-12-03
 
 - README worked example for the gap report: a Slack thread that states a problem, a metric, a must-have and two constraints but no audience returns one `Missing to build a brief:` line for Audience and no brief, and the reply is read together with the thread so nothing it answered is asked for again. No rule or output changed.
