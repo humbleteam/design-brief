@@ -307,6 +307,9 @@ Yes, from whatever unstructured input you already have - transcripts, docs, chat
 **What if my brief is missing information?**
 If Problem or Audience is missing, the skill stops and lists what is needed. If Success metric, Must-haves, or Constraints is missing, the brief still gets built with that bullet marked `(not stated - ...)`.
 
+**What if I only know the user's role?**
+The brief still ships. "For clinic receptionists" names a role and nothing else, so Audience comes back with that role and one marker inside the bullet for the missing parts: `(no size or segment stated - roughly how many, or which segment?; no defining behavior stated - what do they do or need that this product serves?)`. It is not a gap report, because the input did answer Audience in part, and asking for the role again would ask twice for something you already gave. The skill will not complete the bullet from what the product seems to imply either: a scheduling tool for receptionists does not turn into "receptionists who book 30 appointments a day". A bare "users" or "customers" is different. That is no audience at all, and it still stops the brief with a gap report. When a later update supplies the size or the behavior, it folds into the bullet and the marker goes.
+
 ## Related skills
 
 Part of a 10-skill open-source kit for design teams by Humbleteam.
