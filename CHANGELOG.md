@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.20.0] - 2026-12-18
+
+- Step 4 rule and edge case for an input that names a solution but no problem ("we need an admin dashboard"): Problem is still gap-reported, never inferred from the solution, and the gap-report bullet quotes the solution instead of saying `not found in any source`, so the user can see their line was read. An input that states both keeps the pain as Problem; the solution reaches Must-haves only if the input says it has to be that solution.
+
 ## [1.19.0] - 2026-12-13
 
 - README FAQ answers "What if I only know the user's role?": a role with no size or behavior ships the brief with one missing-part marker inside the Audience bullet, not a gap report and not a size or behavior filled in from the product; a bare "users" or "customers" still gap-reports; a later update that supplies the missing part folds it in and retires the marker. README form of the 1.18.0 Step 3 rule. No rule or output changed.

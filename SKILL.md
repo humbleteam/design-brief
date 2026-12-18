@@ -87,6 +87,8 @@ Missing to build a brief:
 - Audience: not found in any source - who specifically will use this (role, rough size, key behavior)?
 ```
 
+An input that names only a solution - "we need an admin dashboard", "build a mobile app for drivers" - has not answered Problem. It says what the team wants built, not what goes wrong without it, and reverse-engineering a pain from the solution ("managers can't see team status") writes a Problem nobody stated. Problem is still gap-reported, but `not found in any source` would tell the user their line was never read, so that bullet quotes it instead: `- Problem: the input names a solution ("an admin dashboard") but not the pain it solves - what goes wrong today without it?` An input that gives both ("support can't see order status, so we need a dashboard") has a Problem: the pain is the bullet, and the solution reaches Must-haves only if the input says it has to be that solution.
+
 One bullet per missing required field. Stop after this block - the user's next reply re-supplies the missing piece, and you re-run Step 2 with the combined input.
 
 ## Step 5 - write the brief
@@ -162,6 +164,7 @@ Rebuilding the whole brief from the directive alone is the primary failure mode 
 | Two sources disagree on a fact (doc says B2B, transcript says B2C) | Surface the conflict by name, quoting both sources, and ask which is canonical. Never pick silently. |
 | A 50-page document is pasted or attached | Extract normally, but cite the specific section or heading per bullet in the source footer, not just the document name. |
 | The input names the audience only partly ("for clinic receptionists": a role, no size, no behavior) | Not a gap report - the input answered Audience in part. Ship the bullet with what was given and mark the missing parts inside it: `(no size or segment stated - ...; no defining behavior stated - ...)`. Never fill them from what the product seems to imply. A bare "users" or "customers" is still no audience and still gap-reports. |
+| The input names a solution but no problem ("we need an admin dashboard") | Problem is not answered - gap-report it. Quote the solution in that bullet, `the input names a solution ("...") but not the pain it solves - what goes wrong today without it?`, so the user can see it was read. Never infer the pain from the solution. When the input states both, the pain is the Problem, and the solution is a must-have only if the input says it has to be that one. |
 | Only Problem or only Audience is missing, not both | Gap-report the one missing field (one bullet) and stop - do not build a half brief while waiting on it, and never list a field the input already answered. |
 | Success metric, Must-haves, or Constraints is missing but Problem and Audience are present | Build the brief. Mark the missing bullet `(not stated - ...)`. Do not gap-report for these three. |
 | A directive arrives but no brief exists yet in the conversation | Treat it as a fresh brief with very thin input - most fields will gap-report. Do not fabricate a brief around a bare directive. |
