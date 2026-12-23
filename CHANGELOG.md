@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.21.0] - 2026-12-23
+
+- README FAQ answers "What if my input only says what to build?": a solution with no pain ("we need an admin dashboard") leaves Problem gap-reported, never inferred from the solution; the gap-report line quotes the solution instead of `not found in any source`; other missing required fields get their own lines; with the pain stated too, the pain is Problem and the solution is a must-have only if the input says it has to be that one. README form of the 1.20.0 Step 4 rule. No rule or output changed.
+
 ## [1.20.0] - 2026-12-18
 
 - Step 4 rule and edge case for an input that names a solution but no problem ("we need an admin dashboard"): Problem is still gap-reported, never inferred from the solution, and the gap-report bullet quotes the solution instead of saying `not found in any source`, so the user can see their line was read. An input that states both keeps the pain as Problem; the solution reaches Must-haves only if the input says it has to be that solution.
